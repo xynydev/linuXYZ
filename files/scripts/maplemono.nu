@@ -1,6 +1,6 @@
 #!/usr/libexec/bluebuild/nu/nu
 
-let variants = http get https://api.github.com/repos/subframe7536/maple-font/releases | get 0 | get assets | where name =~ ".zip"
+let variants = http get https://api.github.com/repos/subframe7536/maple-font/releases  | where ($it.name | str contains ".") | get 0 | get assets | where name =~ ".zip"
 
 [
     "MapleMono-VF.zip", "MapleMonoNormal-VF.zip",
