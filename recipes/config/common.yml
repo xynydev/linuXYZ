@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://schema.blue-build.org/module-stage-list-v1.json
 modules:
   - type: files
     files:
@@ -73,7 +74,6 @@ modules:
         - firefox # default firefox removed in favor of flatpak
 
   - type: default-flatpaks
-    source: ghcr.io/blue-build/modules/default-flatpaks
     configurations:
       - scope: user
         install:
